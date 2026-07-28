@@ -1,0 +1,25 @@
+.spinner-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.spinner {
+  border-radius: 50%;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+  border-top-color: #6c5ce7;
+  animation: spinner-spin 0.8s linear infinite;
+}
+
+.spinner-label {
+  font-size: 13px;
+  color: #9a9aa2;
+  margin: 0;
+}
+
+@keyframes spinner-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
